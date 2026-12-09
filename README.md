@@ -7,6 +7,10 @@
 ## Overview
 This repository contains the bash/SLURM scripts and main evaluation results for the *de novo* genome assembly of the *Arabidopsis thaliana* Nemrut-1 accession using PacBio HiFi reads, as well as a transcriptome assembly using Illumina RNA-seq data.
 
+This is **part 1 of 2** of the Nemrut-1 genome project. The Flye assembly and the Trinity transcriptome produced here are the inputs of **part 2**, the TE and gene annotation and the pangenome synteny analysis: [nemrut1-genome-annotation](https://github.com/guillemarin08/nemrut1-genome-annotation).
+
+The scripts were run on the IBU cluster of the University of Bern (SLURM, Apptainer containers); paths such as `WORKDIR=/data/users/...` must be adapted to run them elsewhere. Raw reads and assemblies are not included.
+
 ## Project Structure
 
 ```text
